@@ -1,0 +1,20 @@
+{
+  "name": "thecloudplaybook-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Cloud Playbook's agent skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thecloudplaybook/agent-skills"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-skills.mjs",
+    "link": "bash scripts/link-skills.sh",
+    "new-skill": "bash scripts/new-skill.sh"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}

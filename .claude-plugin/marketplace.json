@@ -1,0 +1,21 @@
+{
+  "name": "thecloudplaybook",
+  "owner": {
+    "name": "The Cloud Playbook"
+  },
+  "description": "The Cloud Playbook's agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "thecloudplaybook-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Agent skills for AI engineering: context audits, reviews, security, evals, FinOps, and engineering leadership.",
+      "category": "engineering",
+      "keywords": [
+        "agent-skills",
+        "ai-engineering",
+        "context-engineering"
+      ]
+    }
+  ]
+}

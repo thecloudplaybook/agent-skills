@@ -1,0 +1,32 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check skills, manifests, README, docs
+        run: npm run check
+      - name: Check shell scripts parse
+        run: for f in scripts/*.sh skills/*/scripts/*.sh; do bash -n "$f"; done
+      - name: Run context-audit inventory against fixtures
+        run: |
+          bash skills/context-audit/scripts/inventory.sh tests/fixtures/context-audit/messy-repo | grep -q "3 files"
+          bash skills/context-audit/scripts/inventory.sh tests/fixtures/context-audit/no-context-repo | grep -q "No agent context files"
+      - name: Validate Claude Code plugin
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin validate . --strict

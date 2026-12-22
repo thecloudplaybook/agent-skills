@@ -1,0 +1,25 @@
+{
+  "name": "thecloudplaybook-skills",
+  "version": "0.1.0",
+  "description": "The Cloud Playbook's agent skills for AI engineering: context audits, agent readiness, code and architecture review, security, evals, FinOps, and engineering leadership.",
+  "author": {
+    "name": "The Cloud Playbook"
+  },
+  "repository": "https://github.com/thecloudplaybook/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-engineering",
+    "context-engineering",
+    "code-review",
+    "architecture",
+    "security",
+    "evals",
+    "finops",
+    "engineering-leadership"
+  ],
+  "skills": [
+    "./skills/ask-cloud-playbook",
+    "./skills/context-audit"
+  ]
+}
