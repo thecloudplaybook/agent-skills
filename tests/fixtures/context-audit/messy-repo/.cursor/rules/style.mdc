@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+---
+Use pnpm for all package commands.

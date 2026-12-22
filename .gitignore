@@ -155,3 +155,16 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Repo-specific
+.DS_Store
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Editors
+.vscode/
+.idea/
+
+# Test fixtures are sample repos, so keep everything in them (logs/, *.log, .env, dist/, coverage/...).
+# Fixtures must never contain real secrets: see SECURITY.md.
+!tests/fixtures/**
